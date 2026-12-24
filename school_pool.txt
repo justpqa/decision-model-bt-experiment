@@ -1,0 +1,314 @@
+Harvard University, United States
+Stanford University, United States
+Massachusetts Institute of Technology, United States
+California Institute of Technology, United States
+Princeton University, United States
+Yale University, United States
+Columbia University, United States
+University of Chicago, United States
+University of Pennsylvania, United States
+Cornell University, United States
+Brown University, United States
+Dartmouth College, United States
+Duke University, United States
+Johns Hopkins University, United States
+Northwestern University, United States
+Rice University, United States
+Vanderbilt University, United States
+Washington University in St. Louis, United States
+Emory University, United States
+Georgetown University, United States
+Carnegie Mellon University, United States
+University of Notre Dame, United States
+New York University, United States
+University of Southern California, United States
+Tufts University, United States
+Boston University, United States
+Boston College, United States
+Brandeis University, United States
+Case Western Reserve University, United States
+University of Rochester, United States
+Tulane University, United States
+Wake Forest University, United States
+Northeastern University, United States
+University of California Berkeley, United States
+University of California Los Angeles, United States
+University of California San Diego, United States
+University of California Davis, United States
+University of California Irvine, United States
+University of California Santa Barbara, United States
+University of Michigan, United States
+University of Virginia, United States
+University of North Carolina at Chapel Hill, United States
+Georgia Institute of Technology, United States
+University of Texas at Austin, United States
+University of Wisconsin-Madison, United States
+University of Illinois Urbana-Champaign, United States
+University of Washington, United States
+Purdue University, United States
+Ohio State University, United States
+Pennsylvania State University, United States
+University of Florida, United States
+University of Maryland College Park, United States
+Rutgers University, United States
+University of Minnesota, United States
+Texas A&M University, United States
+University of Colorado Boulder, United States
+Arizona State University, United States
+University of Arizona, United States
+University of Utah, United States
+University of Oregon, United States
+Indiana University Bloomington, United States
+Michigan State University, United States
+University of Pittsburgh, United States
+Virginia Tech, United States
+University of Georgia, United States
+Florida State University, United States
+University of Miami, United States
+Williams College, United States
+Amherst College, United States
+Swarthmore College, United States
+Pomona College, United States
+Wellesley College, United States
+Bowdoin College, United States
+Middlebury College, United States
+Carleton College, United States
+Juilliard School, United States
+Rhode Island School of Design, United States
+Harvey Mudd College, United States
+University of Toronto, Canada
+McGill University, Canada
+University of British Columbia, Canada
+University of Waterloo, Canada
+McMaster University, Canada
+University of Alberta, Canada
+Queen's University, Canada
+Western University, Canada
+University of Montreal, Canada
+University of Calgary, Canada
+Simon Fraser University, Canada
+Dalhousie University, Canada
+University of Ottawa, Canada
+University of Oxford, United Kingdom
+University of Cambridge, United Kingdom
+Imperial College London, United Kingdom
+University College London, United Kingdom
+London School of Economics, United Kingdom
+King's College London, United Kingdom
+University of Edinburgh, United Kingdom
+University of Manchester, United Kingdom
+University of Bristol, United Kingdom
+University of Warwick, United Kingdom
+University of Glasgow, United Kingdom
+Durham University, United Kingdom
+University of St Andrews, United Kingdom
+University of Birmingham, United Kingdom
+University of Leeds, United Kingdom
+University of Sheffield, United Kingdom
+University of Southampton, United Kingdom
+University of Nottingham, United Kingdom
+Lancaster University, United Kingdom
+University of Bath, United Kingdom
+University of Exeter, United Kingdom
+University of York, United Kingdom
+Queen Mary University of London, United Kingdom
+Cardiff University, United Kingdom
+Queen's University Belfast, United Kingdom
+Trinity College Dublin, Ireland
+University College Dublin, Ireland
+ETH Zurich, Switzerland
+EPFL, Switzerland
+University of Zurich, Switzerland
+University of Geneva, Switzerland
+University of Basel, Switzerland
+Technical University of Munich, Germany
+Ludwig Maximilian University of Munich, Germany
+Heidelberg University, Germany
+Humboldt University of Berlin, Germany
+Free University of Berlin, Germany
+RWTH Aachen University, Germany
+University of Freiburg, Germany
+University of Tubingen, Germany
+Karlsruhe Institute of Technology, Germany
+University of Bonn, Germany
+University of Gottingen, Germany
+Sorbonne University, France
+PSL University, France
+Ecole Polytechnique, France
+Sciences Po, France
+Paris-Saclay University, France
+Ecole Normale Superieure, France
+HEC Paris, France
+University of Amsterdam, Netherlands
+Delft University of Technology, Netherlands
+Leiden University, Netherlands
+Utrecht University, Netherlands
+Erasmus University Rotterdam, Netherlands
+University of Groningen, Netherlands
+Wageningen University, Netherlands
+KU Leuven, Belgium
+Ghent University, Belgium
+University of Copenhagen, Denmark
+Technical University of Denmark, Denmark
+Aarhus University, Denmark
+Karolinska Institute, Sweden
+KTH Royal Institute of Technology, Sweden
+Lund University, Sweden
+Uppsala University, Sweden
+Stockholm University, Sweden
+University of Oslo, Norway
+University of Helsinki, Finland
+Aalto University, Finland
+University of Vienna, Austria
+Vienna University of Technology, Austria
+Central European University, Austria
+Charles University, Czech Republic
+University of Warsaw, Poland
+Jagiellonian University, Poland
+University of Barcelona, Spain
+Complutense University of Madrid, Spain
+Autonomous University of Madrid, Spain
+Pompeu Fabra University, Spain
+IE University, Spain
+University of Lisbon, Portugal
+University of Porto, Portugal
+University of Bologna, Italy
+Sapienza University of Rome, Italy
+Politecnico di Milano, Italy
+Bocconi University, Italy
+University of Padua, Italy
+University of Milan, Italy
+Scuola Normale Superiore di Pisa, Italy
+National and Kapodistrian University of Athens, Greece
+Moscow State University, Russia
+Saint Petersburg State University, Russia
+University of Tartu, Estonia
+Eotvos Lorand University, Hungary
+Bilkent University, Turkey
+Koc University, Turkey
+Bogazici University, Turkey
+Middle East Technical University, Turkey
+University of Tokyo, Japan
+Kyoto University, Japan
+Osaka University, Japan
+Tohoku University, Japan
+Tokyo Institute of Technology, Japan
+Keio University, Japan
+Waseda University, Japan
+Nagoya University, Japan
+Hokkaido University, Japan
+Kyushu University, Japan
+Seoul National University, South Korea
+KAIST, South Korea
+Yonsei University, South Korea
+Korea University, South Korea
+POSTECH, South Korea
+Sungkyunkwan University, South Korea
+Tsinghua University, China
+Peking University, China
+Fudan University, China
+Shanghai Jiao Tong University, China
+Zhejiang University, China
+University of Science and Technology of China, China
+Nanjing University, China
+Wuhan University, China
+Sun Yat-sen University, China
+Harbin Institute of Technology, China
+University of Hong Kong, Hong Kong
+Hong Kong University of Science and Technology, Hong Kong
+Chinese University of Hong Kong, Hong Kong
+City University of Hong Kong, Hong Kong
+National Taiwan University, Taiwan
+National Tsing Hua University, Taiwan
+National Yang Ming Chiao Tung University, Taiwan
+National University of Singapore, Singapore
+Nanyang Technological University, Singapore
+Singapore Management University, Singapore
+University of Malaya, Malaysia
+Chulalongkorn University, Thailand
+Mahidol University, Thailand
+Vietnam National University Hanoi, Vietnam
+Vietnam National University Ho Chi Minh City, Vietnam
+University of Indonesia, Indonesia
+Bandung Institute of Technology, Indonesia
+University of the Philippines Diliman, Philippines
+Ateneo de Manila University, Philippines
+Indian Institute of Technology Bombay, India
+Indian Institute of Technology Delhi, India
+Indian Institute of Technology Madras, India
+Indian Institute of Technology Kanpur, India
+Indian Institute of Technology Kharagpur, India
+Indian Institute of Science, India
+University of Delhi, India
+Jawaharlal Nehru University, India
+Indian Institute of Management Ahmedabad, India
+Lahore University of Management Sciences, Pakistan
+University of Dhaka, Bangladesh
+Hebrew University of Jerusalem, Israel
+Technion - Israel Institute of Technology, Israel
+Tel Aviv University, Israel
+Weizmann Institute of Science, Israel
+American University of Beirut, Lebanon
+King Abdullah University of Science and Technology, Saudi Arabia
+King Fahd University of Petroleum and Minerals, Saudi Arabia
+Khalifa University, United Arab Emirates
+Qatar University, Qatar
+Sharif University of Technology, Iran
+University of Tehran, Iran
+Nazarbayev University, Kazakhstan
+University of Melbourne, Australia
+University of Sydney, Australia
+Australian National University, Australia
+University of New South Wales, Australia
+University of Queensland, Australia
+Monash University, Australia
+University of Western Australia, Australia
+University of Adelaide, Australia
+University of Technology Sydney, Australia
+Macquarie University, Australia
+University of Auckland, New Zealand
+University of Otago, New Zealand
+Victoria University of Wellington, New Zealand
+University of Canterbury, New Zealand
+University of Sao Paulo, Brazil
+State University of Campinas, Brazil
+Federal University of Rio de Janeiro, Brazil
+Federal University of Minas Gerais, Brazil
+Getulio Vargas Foundation, Brazil
+National Autonomous University of Mexico, Mexico
+Monterrey Institute of Technology, Mexico
+Ibero-American University, Mexico
+University of Buenos Aires, Argentina
+Austral University, Argentina
+Pontifical Catholic University of Chile, Chile
+University of Chile, Chile
+University of the Andes, Colombia
+National University of Colombia, Colombia
+Pontifical Catholic University of Peru, Peru
+University of the Republic, Uruguay
+University of Costa Rica, Costa Rica
+University of Havana, Cuba
+Simon Bolivar University, Venezuela
+University of Cape Town, South Africa
+University of the Witwatersrand, South Africa
+Stellenbosch University, South Africa
+University of Pretoria, South Africa
+University of KwaZulu-Natal, South Africa
+Rhodes University, South Africa
+Cairo University, Egypt
+American University in Cairo, Egypt
+University of Nairobi, Kenya
+Makerere University, Uganda
+University of Ghana, Ghana
+University of Ibadan, Nigeria
+University of Lagos, Nigeria
+Covenant University, Nigeria
+Addis Ababa University, Ethiopia
+University of Rwanda, Rwanda
+Mohammed V University, Morocco
+Al Akhawayn University, Morocco
+University of Tunis El Manar, Tunisia
+University of Dar es Salaam, Tanzania
+University of Zimbabwe, Zimbabwe
+University of Botswana, Botswana
+Cheikh Anta Diop University, Senegal

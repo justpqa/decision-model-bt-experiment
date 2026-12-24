@@ -1,0 +1,8 @@
+tqdm
+numpy
+matplotlib
+scipy
+torch
+mlx
+mlx-lm
+ipykernel
