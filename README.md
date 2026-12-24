@@ -31,5 +31,4 @@ uv pip install -r requirements.txt
 
 - ✅ Experiment with Kev 0.8B on 2 simple candidates pools and prompt
 - ✅ Experiment with Kev 4B on same pools
-- ⬜ Experiment with Jev on same pools
-- ⬜ Extend previous experiments to candidates not in a closed pool
+- 🔄 Extend previous experiments to candidates not in a closed pool
